@@ -19,6 +19,7 @@
 </p>
 
 ---
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=shreepalgoyal&base=100)
 
 ### 🧑‍💻 About me
 
