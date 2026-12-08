@@ -14,6 +14,9 @@
 </p>
 
 <p align="center">
+ <a href="https://shreepalgoyal.vercel.app" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Shreepal Goyal Portfolio" />
+</a>
   <a href="https://techgenerous.com"><img src="https://img.shields.io/badge/TechGenerous-Visit%20website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="TechGenerous" /></a>
   <a href="https://github.com/shreepalgoyal?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20projects-24292f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub projects" /></a>
 </p>
